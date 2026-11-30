@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7eee4">
+  <meta name="description" content="Delicias Sofía: pasteles y postres personalizados, sandwichones y panadería. Haz tu pedido por WhatsApp en Mérida, Yucatán.">
+  <title>Delicias Sofía | Sabor casero para cada ocasión</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Delicias Sofía, inicio">
+      <img src="assets/logo-delicias-sofia.png" alt="Logotipo de Delicias Sofía">
+      <span>Delicias <strong>Sofía</strong></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#personaliza">Personaliza</a>
+      <a href="#entregas">Entregas</a>
+      <a class="nav-cta" href="#pedido">Haz tu pedido</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">HECHO CON AMOR · HECHO PARA COMPARTIR</span>
+        <h1>Sabor casero<br><em>para cada ocasión.</em></h1>
+        <p>Pasteles y postres personalizados, sandwichones y mucho más. Cuéntanos qué se te antoja y lo hacemos realidad.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalogo">Explorar catálogo</a>
+          <a class="button button-outline" href="#pedido">Solicitar pedido</a>
+        </div>
+        <div class="hero-note"><span class="note-dot"></span> Pedidos personalizados por WhatsApp</div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/pastel-chocolate.jpg" alt="Pastel decorado elaborado por Delicias Sofía">
+        <div class="photo-tag"><span>♡</span> Un detalle hecho especialmente para ti</div>
+      </div>
+      <div class="hero-decoration" aria-hidden="true">Sofía</div>
+    </section>
+
+    <section class="trust-strip" aria-label="Características del servicio">
+      <div><span>♡</span><p><strong>Hecho bajo pedido</strong><small>Preparamos tu solicitud</small></p></div>
+      <div><span>✿</span><p><strong>A tu gusto</strong><small>Elige diseño y sabor</small></p></div>
+      <div><span>⌂</span><p><strong>Dos modalidades</strong><small>Entrega o recoge</small></p></div>
+    </section>
+
+    <section class="section catalog-section" id="catalogo">
+      <div class="section-heading">
+        <div><span class="eyebrow">NUESTRO CATÁLOGO</span><h2>Algo rico para <em>cada momento</em></h2></div>
+        <p>Explora nuestras categorías y dinos qué te gustaría pedir. Los precios y detalles se confirman directamente por WhatsApp.</p>
+      </div>
+
+      <div class="category-grid">
+        <article class="category-card category-featured">
+          <img src="assets/pastel-redondo.jpg" alt="Pastel personalizado con decoración verde">
+          <div class="category-content"><span class="category-kicker">PARA CELEBRAR</span><h3>Pasteles</h3><p>Diseños y sabores a elección del cliente.</p><a href="#pedido" data-product="Pastel personalizado">Solicitar información <span>↗</span></a></div>
+        </article>
+        <article class="category-card">
+          <img src="assets/postres-florales.jpg" alt="Repostería decorada en forma de flores">
+          <div class="category-content"><span class="category-kicker">PEQUEÑOS ANTOJOS</span><h3>Postres</h3><p>Pregunta por opciones y decoraciones personalizadas.</p><a href="#pedido" data-product="Postres personalizados">Solicitar información <span>↗</span></a></div>
+        </article>
+        <article class="category-card">
+          <img src="assets/sandwichones.jpg" alt="Dos presentaciones de sandwichones">
+          <div class="category-content"><span class="category-kicker">PARA COMPARTIR</span><h3>Sandwichones</h3><p>Consulta presentaciones y disponibilidad.</p><a href="#pedido" data-product="Sandwichón">Solicitar información <span>↗</span></a></div>
+        </article>
+        <article class="category-card bakery-card">
+          <div class="bakery-art" aria-hidden="true"><span>🥐</span><span>🍞</span><span>♡</span></div>
+          <div class="category-content"><span class="category-kicker">RECIÉN HECHO</span><h3>Panadería</h3><p>Estamos preparando esta sección. Escríbenos para consultar opciones.</p><a href="#pedido" data-product="Panadería">Consultar por WhatsApp <span>↗</span></a></div>
+        </article>
+      </div>
+      <p class="small-note">Las fotografías corresponden a trabajos compartidos por el negocio. La disponibilidad de cada producto se confirma al realizar la consulta.</p>
+    </section>
+
+    <section class="custom-section" id="personaliza">
+      <div class="custom-image">
+        <img src="assets/pastel-verde.jpg" alt="Pastel decorado para una ocasión especial">
+        <span class="floating-stamp">A tu<br>manera ♡</span>
+      </div>
+      <div class="custom-copy">
+        <span class="eyebrow">TÚ LO IMAGINAS, LO PLATICAMOS</span>
+        <h2>Un diseño especial<br><em>para tu ocasión.</em></h2>
+        <p>En pasteles y postres puedes elegir el diseño y el sabor que más te guste. Cuéntanos tu idea y comparte una imagen de inspiración por WhatsApp para revisar los detalles.</p>
+        <ul><li>Diseño elegido por ti</li><li>Sabor de tu preferencia</li><li>Fecha solicitada, sujeta a disponibilidad</li></ul>
+        <a class="button button-primary" href="#pedido" data-product="Producto personalizado">Quiero personalizar</a>
+      </div>
+    </section>
+
+    <section class="section order-section" id="pedido">
+      <div class="section-heading centered">
+        <span class="eyebrow">EMPECEMOS CON TU PEDIDO</span>
+        <h2>Cuéntanos qué se te <em>antoja.</em></h2>
+        <p>Completa estos datos. Se abrirá WhatsApp con tu solicitud lista para enviar.</p>
+      </div>
+      <form id="orderForm" class="order-form">
+        <div class="form-row">
+          <label>¿Qué te gustaría pedir?
+            <select id="product" required>
+              <option value="">Selecciona una opción</option>
+              <option>Pastel personalizado</option>
+              <option>Postres personalizados</option>
+              <option>Sandwichón</option>
+              <option>Panadería</option>
+              <option>Otro / Quiero consultar</option>
+            </select>
+          </label>
+          <label>¿Para qué fecha lo necesitas?
+            <input id="date" type="date">
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Sabor de preferencia
+            <input id="flavor" type="text" placeholder="Escribe el sabor que te gustaría">
+          </label>
+          <label>Tipo de diseño o decoración
+            <input id="design" type="text" placeholder="Describe tu idea o temática">
+          </label>
+        </div>
+        <label>Cuéntanos un poco más
+          <textarea id="details" rows="3" placeholder="Cantidad, tamaño, ocasión u otro detalle que debamos conocer..."></textarea>
+        </label>
+        <fieldset>
+          <legend>¿Cómo deseas recibir tu pedido?</legend>
+          <div class="delivery-options">
+            <label class="choice"><input type="radio" name="delivery" value="Entrega a domicilio" required><span>⌂</span><strong>Entrega a domicilio</strong><small>Consultar cobertura y costo</small></label>
+            <label class="choice"><input type="radio" name="delivery" value="Recoger en el establecimiento"><span>♧</span><strong>Recoger</strong><small>Coordinar hora por WhatsApp</small></label>
+          </div>
+        </fieldset>
+        <label id="addressLabel" class="hidden">Dirección de entrega
+          <input id="address" type="text" placeholder="Colonia, calle y referencias">
+        </label>
+        <button class="button button-primary submit-button" type="submit">Enviar solicitud por WhatsApp <span>↗</span></button>
+        <p class="form-disclaimer">El envío del mensaje no confirma el pedido. El negocio revisará disponibilidad, precio y detalles contigo.</p>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="delivery-section" id="entregas">
+      <div><span class="eyebrow">CERCA DE TI</span><h2>Elige cómo recibir<br><em>tus delicias.</em></h2><p>Estamos en la Ampliación del Fraccionamiento Francisco de Montejo, Mérida, Yucatán.</p></div>
+      <div class="delivery-card"><span class="delivery-icon">⌂</span><h3>Entrega a domicilio</h3><p>Consulta por WhatsApp si tu zona cuenta con cobertura y cuál sería el costo.</p></div>
+      <div class="delivery-card"><span class="delivery-icon">♡</span><h3>Recoger en el establecimiento</h3><p>Coordina por WhatsApp la hora y los detalles para recoger tu pedido.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#inicio">Delicias <strong>Sofía</strong> ♡</a>
+    <p>Sabor casero para cada ocasión.</p>
+    <a href="https://wa.me/529991208936" target="_blank" rel="noopener">WhatsApp · +52 999 120 8936</a>
+    <small>© <span id="year"></span> Delicias Sofía. Hecho con cariño.</small>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/529991208936?text=Hola%2C%20Delicias%20Sof%C3%ADa.%20Quisiera%20informaci%C3%B3n%20sobre%20sus%20productos." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">☏</a>
+  <script src="app.js"></script>
+</body>
+</html>
