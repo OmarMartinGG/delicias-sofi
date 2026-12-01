@@ -1,7 +1,7 @@
-# Delicias Sofía — sitio web (primera versión)
+# Delicias Sofi — sitio web (primera versión)
 
 ## Cómo abrirlo
-1. Descarga y extrae `delicias-sofia-web.zip`.
+1. Descarga y extrae `delicias-sofi-web.zip`.
 2. Abre la carpeta `delicias_sofia_web`.
 3. Haz doble clic en `index.html` para abrir el sitio en tu navegador.
 

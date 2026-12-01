@@ -61,7 +61,7 @@ document.querySelector("#orderForm").addEventListener("submit", event => {
   }
 
   const lines = [
-    "¡Hola, Delicias Sofía! Quisiera solicitar información para hacer un pedido.",
+    "¡Hola, Delicias Sofi! Quisiera solicitar información para hacer un pedido.",
     "",
     `Producto: ${product}`,
     date ? `Fecha deseada: ${date}` : "",
